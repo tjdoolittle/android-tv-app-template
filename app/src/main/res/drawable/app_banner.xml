@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 320x180 TV launcher banner: dark card with a generic accent play glyph. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <path
+        android:fillColor="#0F1115"
+        android:pathData="M0,0 h320 v180 h-320 z" />
+    <path
+        android:fillColor="#2962FF"
+        android:pathData="M140,60 L188,90 L140,120 Z" />
+</vector>

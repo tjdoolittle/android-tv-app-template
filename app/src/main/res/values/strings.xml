@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TV App Template</string>
+    <string name="subtitle">Your Android TV app starts here.</string>
+    <string name="button_label">Press me</string>
+    <string name="button_toast">It works! Now build your app.</string>
+</resources>
